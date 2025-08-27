@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "yd2+X8UKCUAc6SiuZjK/j835CtVfP/4NQI317bIAvkA=",
+  "Source": "websocketbackend",
+  "BasePath": "_content/websocketbackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
